@@ -26,6 +26,7 @@
         "morgan": "^1.10.1",
         "multer": "^2.0.2",
         "nconf": "^0.13.0",
+        "node-gyp": "^13.2.0",
         "node-gyp": "^12.0.0",
         "request": "^2.82.0",
         "sync-request": "3.0.1",
@@ -7648,13 +7649,6 @@
       "resolved": "https://registry.npmjs.org/tar/-/tar-7.5.24.tgz",
       "integrity": "sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==",
       "license": "BlueOak-1.0.0",
-      "dependencies": {
-        "@isaacs/fs-minipass": "^4.0.0",
-        "chownr": "^3.0.0",
-        "minipass": "^7.1.2",
-        "minizlib": "^3.1.0",
-        "yallist": "^5.0.0"
-      },
       "engines": {
         "node": ">=18"
       }
